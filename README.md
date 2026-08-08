@@ -17,3 +17,11 @@ Welcome to my self-study portfolio. This repository documents my learning journe
 ### 3. Aquaculture Sensor Fault Detection (`project_3.ipynb`)
 *   **Estimated Date:** August 2026 (Recent Study)
 *   **Focus:** Real-time simulation and anomaly detection of Dissolved Oxygen (DO) sensor noise and malfunctions in pond aquaculture systems.
+
+
+
+## My Learning Journey & Future Roadmap
+
+*   **Current Technical Scope:** I am currently in my 4th semester, and my Python skills are focused on Core Python, NumPy, Pandas, Matplotlib, and Seaborn. I have not yet studied Machine Learning libraries like **Scikit-Learn**.
+*   **Acknowledged Limitations:** Because I am still in the early stages of my learning journey, these projects do not use advanced predictive models such as **Linear Regression** or **Random Forest**. I prioritized mastering basic data cleaning, simulation logic, and exploratory data analysis (EDA) first.
+*   **Future Goals:** My immediate goal is to learn Scikit-Learn. Once I grasp the fundamentals, I plan to build self-study replication projects directly inspired by Dr. Jayanta Kumar Basak's published models (specifically focusing on Random Forest and Support Vector Machines for ecological and agricultural forecasting). My ultimate goal is to transition from basic simulation to real-world project deployment under proper academic guidance.
